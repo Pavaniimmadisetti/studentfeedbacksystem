@@ -1,0 +1,15 @@
+CREATE TABLE Forms (
+    FormID INT AUTO_INCREMENT PRIMARY KEY,
+    Title VARCHAR(200) NOT NULL,
+    SubjectType ENUM('Core','Elective') NOT NULL,
+    AcademicYear VARCHAR(10) NOT NULL,
+    Semester INT NOT NULL CHECK (Semester BETWEEN 1 AND 8),
+    Section VARCHAR(10) NOT NULL Default 'Z',
+    FeedbackPeriod ENUM('MID','END') NOT NULL,
+    AssignFacultyID INT NOT NULL,
+    CourseID VARCHAR(20) NOT NULL,
+    FacultyID VARCHAR(20) NOT NULL,
+    ActiveFrom DATE,
+    ActiveTo DATE,
+    CreatedOn DATETIME DEFAULT CURRENT_TIMESTAMP
+);

@@ -1,0 +1,51 @@
+CREATE TABLE StudentFeedback (
+
+    FormID INT NOT NULL,
+    StudentID VARCHAR(20) NOT NULL,
+    CourseID VARCHAR(20) NOT NULL,
+    FacultyID VARCHAR(20) NOT NULL,
+
+    Question1 TINYINT CHECK (Question1 BETWEEN 1 AND 5),
+    Question2 TINYINT CHECK (Question2 BETWEEN 1 AND 5),
+    Question3 TINYINT CHECK (Question3 BETWEEN 1 AND 5),
+    Question4 TINYINT CHECK (Question4 BETWEEN 1 AND 5),
+    Question5 TINYINT CHECK (Question5 BETWEEN 1 AND 5),
+    Question6 TINYINT CHECK (Question6 BETWEEN 1 AND 5),
+    Question7 TINYINT CHECK (Question7 BETWEEN 1 AND 5),
+    Question8 TINYINT CHECK (Question8 BETWEEN 1 AND 5),
+    Question9 TINYINT CHECK (Question9 BETWEEN 1 AND 5),
+    Question10 TINYINT CHECK (Question10 BETWEEN 1 AND 5),
+
+    Question11 VARCHAR(500),
+    Question12 VARCHAR(500),
+    Question13 VARCHAR(500),
+
+    Question14 TINYINT CHECK (Question14 BETWEEN 1 AND 5),
+    Question15 TINYINT CHECK (Question15 BETWEEN 1 AND 5),
+    Question16 TINYINT CHECK (Question16 BETWEEN 1 AND 5),
+    Question17 TINYINT CHECK (Question17 BETWEEN 1 AND 5),
+    Question18 TINYINT CHECK (Question18 BETWEEN 1 AND 5),
+    Question19 TINYINT CHECK (Question19 BETWEEN 1 AND 5),
+    Question20 TINYINT CHECK (Question20 BETWEEN 1 AND 5),
+    Question21 TINYINT CHECK (Question21 BETWEEN 1 AND 5),
+    Question22 TINYINT CHECK (Question22 BETWEEN 1 AND 5),
+    Question23 TINYINT CHECK (Question23 BETWEEN 1 AND 5),
+    Question24 TINYINT CHECK (Question24 BETWEEN 1 AND 5),
+    Question25 TINYINT CHECK (Question25 BETWEEN 1 AND 5),
+    Question26 TINYINT CHECK (Question26 BETWEEN 1 AND 5),
+    Question27 TINYINT CHECK (Question27 BETWEEN 1 AND 5),
+    Question28 TINYINT CHECK (Question28 BETWEEN 1 AND 5),
+    Question29 TINYINT CHECK (Question29 BETWEEN 1 AND 5),
+    Question30 TINYINT CHECK (Question30 BETWEEN 1 AND 5),
+    Question31 TINYINT CHECK (Question31 BETWEEN 1 AND 5),
+
+    Question32 VARCHAR(500),
+    Question33 VARCHAR(500),
+    Question34 VARCHAR(500),
+
+    SubmittedAt DATETIME DEFAULT CURRENT_TIMESTAMP,
+
+    PRIMARY KEY (FormID, StudentID),
+
+    FOREIGN KEY (FormID) REFERENCES Forms(FormID)
+);

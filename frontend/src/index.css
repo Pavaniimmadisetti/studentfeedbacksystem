@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #020817;
+}
+
+/* Input focus rings */
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #3B82F6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.2); }
+
+/* Spinner animation */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Link reset */
+a { text-decoration: none; color: inherit; }
+
+/* Button reset */
+button { font-family: inherit; }
+
+
+
+/* ── Force dark theme on ALL native select dropdowns everywhere ── */
+select,
+select option,
+select optgroup {
+  background-color: #0D1829 !important;
+  color: #E2E8F0 !important;
+}
+
+select option:hover,
+select option:focus,
+select option:checked {
+  background-color: #1E3A5F !important;
+  color: #60A5FA !important;
+}
+
+select:focus {
+  outline: none !important;
+  border-color: rgba(59,130,246,0.6) !important;
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.15) !important;
+}
+
+input:focus {
+  outline: none !important;
+  border-color: rgba(59,130,246,0.6) !important;
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.15) !important;
+}
+
+input::placeholder {
+  color: #475569 !important;
+}
+
+/* Scrollbar inside select popups */
+select::-webkit-scrollbar { width: 6px; }
+select::-webkit-scrollbar-track { background: #0D1829; }
+select::-webkit-scrollbar-thumb { background: #1E3A5F; border-radius: 3px; }
+
+/* ── Force white background on ALL main content divs ── */
+#root > div,
+#root > div > div:last-child {
+  background: #F1F5F9 !important;
+}
+
+/* ── Modal overlay — semi-transparent only ── */
+div[style*="position: \"fixed\""][style*="inset: 0"],
+div[style*="position:\"fixed\""][style*="inset:0"] {
+  background: rgba(15, 23, 42, 0.45) !important;
+}

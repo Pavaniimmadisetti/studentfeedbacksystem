@@ -1,0 +1,15 @@
+CREATE TABLE CoursesTaken (
+    CourseTakenID INT AUTO_INCREMENT PRIMARY KEY,
+    StudentID VARCHAR(20) NOT NULL,
+    AssignFacultyID INT NOT NULL,
+    CourseID VARCHAR(20) NOT NULL,
+    Semester INT NOT NULL CHECK (Semester BETWEEN 1 AND 8),
+    Section VARCHAR(10) NOT NULL,
+    AcademicYear VARCHAR(10) NOT NULL,
+    CreatedOn DATETIME DEFAULT CURRENT_TIMESTAMP,
+
+    FOREIGN KEY (StudentID) REFERENCES Student(RegistrationNo),
+    FOREIGN KEY (AssignFacultyID) REFERENCES AssignFaculty(AssignFacultyID),
+    FOREIGN KEY (CourseID) REFERENCES Courses(CourseID),
+    Unique(StudentID,AssignFacultyID)
+);

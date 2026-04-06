@@ -1,0 +1,12 @@
+CREATE TABLE AssignFaculty (
+    AssignFacultyID INT AUTO_INCREMENT PRIMARY KEY,
+    CourseID VARCHAR(20) NOT NULL,
+    FacultyID VARCHAR(20) NOT NULL,
+    Semester INT NOT NULL CHECK (Semester BETWEEN 1 AND 8),
+    Section VARCHAR(10) NOT NULL Default 'Z',
+    AcademicYear VARCHAR(10) NOT NULL,
+    CreatedOn DATETIME DEFAULT CURRENT_TIMESTAMP,
+
+    FOREIGN KEY (CourseID) REFERENCES Courses(CourseID),
+    FOREIGN KEY (FacultyID) REFERENCES Faculty(FacultyID)
+);
