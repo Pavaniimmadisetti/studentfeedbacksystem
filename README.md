@@ -1,4 +1,4 @@
-# 🎓 BEC College Management System
+# 🎓 FeedBack College Management System
 
 A full-stack college management system built with **React + FastAPI + MySQL**.
 
